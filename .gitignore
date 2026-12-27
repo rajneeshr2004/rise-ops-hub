@@ -1,0 +1,68 @@
+# Python environments and cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Local databases and SQLite sidecar files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.db-journal
+*.db-wal
+*.db-shm
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local automation credentials / exports containing secrets
+**/*credentials*.json
+**/*.secret
+
+# Local backup and patch files
+/backend-source.zip
+/models_postgresql_patch.txt
+
+# Local development backups and temporary patches
+.phaseB_monitoring_backup/
+payload/
+apply_patch.py
+backend-source.zip
+models_postgresql_patch.txt
+README.txt
+
+# All local database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+
+# Frontend development backup files
+frontend/src/*.bak
+frontend/src/*backup*

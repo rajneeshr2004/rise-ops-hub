@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic-settings
+email-validator
+pytest
+httpx
+python-multipart
+psycopg[binary]>=3.2,<4
+python-dotenv
