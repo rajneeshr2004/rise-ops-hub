@@ -75,15 +75,14 @@ app.add_middleware(
 # ==========================================
 
 # Public routes required by the student portal and external demo workflows.
-# The mock payment webhook is intentionally public for this local prototype;
-# a real payment provider must use signature verification before production.
+# The simulated payment webhook remains administrator-protected.
+# Real payment providers require signature verification before integration.
 PUBLIC_API_ROUTES = {
     ("POST", "/api/auth/login"),
     ("POST", "/api/leads"),
     ("POST", "/api/leads/"),
     ("POST", "/api/applications/public"),
     ("GET", "/api/matching/taxonomy"),
-    ("POST", "/api/payments/webhook/mock"),
 }
 
 
