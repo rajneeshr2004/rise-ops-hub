@@ -77,6 +77,7 @@ def _trigger_application_notification(
         "application_reference": f"APP-{application.id:04d}",
         "application_id": application.id,
         "student_name": student.student_name,
+        "parent_email": lead.email,
         "lead_id": lead.id,
         "research_interest": application.research_interest,
         "subject_area": application.subject_area,
