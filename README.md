@@ -258,5 +258,19 @@ rise-ops-hub/
 
 Demonstrate practical software development, workflow automation, database integration, API development, operational process design and reliability testing through a business operations use case.
 
+## Project Screenshots
 
+### 1. Public Student Portal
+![Public student portal](docs/screenshots/01-public-portal.png)
 
+### 2. Administrator Dashboard
+![Administrator dashboard](docs/screenshots/02-admin-dashboard.png)
+
+### 3. Application Management
+![Application management](docs/screenshots/03-applications.png)
+
+### 4. Automated Lead Capture
+![Lead capture automation](docs/screenshots/04-automation-workflow.png)
+
+### 5. Additional Automation View
+![Additional automation workflow](docs/screenshots/05-automation-workflow.png)
