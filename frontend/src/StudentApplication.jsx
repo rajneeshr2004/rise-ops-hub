@@ -199,7 +199,7 @@ export default function StudentApplication() {
             <h2>Thank you, {application.student?.student_name || 'researcher'}.</h2>
             <p>Your research application has been recorded and is now in the admissions review queue.</p>
             <div className="student-success-reference"><span>APPLICATION REFERENCE</span><strong>APP-{String(application.id).padStart(4, '0')}</strong><small>Status: {labelFor(application.status)}</small></div>
-            <a className="student-submit-button student-back-button" href="/">Return to workspace</a>
+            <a className="student-submit-button student-back-button" href="/admin">Return to workspace</a>
           </section>
         ) : !leadId ? (
           <section className="student-error-card"><h2>Application link not recognised</h2><p>Please use the application link supplied after your enquiry. The link must include a valid lead reference.</p></section>
